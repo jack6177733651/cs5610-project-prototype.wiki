@@ -9,7 +9,7 @@ For example, you can enter "the thing" and hit the search button
 ### Summary results:
 After entering a title and clicking on the search button a list of 10 movies that match/partially match the title that you entered will pop up.
 
-For example, the search for "the things" produces:
+For example, the search for "the thing" produces:
 * The Thing
 * The Thing
 * Do the Right Thing
