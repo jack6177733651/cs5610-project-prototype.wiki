@@ -23,4 +23,7 @@ For example, the search for "the thing" produces:
 
 ### Details results:
 Clicking on any of the movies in the search list will navigate you to the details page for that movie. This information comes from another fetch call (https://www.omdbapi.com/?apikey=4dc3a14a&i=${movieId}). This page describes the movie in more detail, giving information such as the movie's release year, genre, director, actors, a summary, and a poster image.
+
+### Heroku Link to prototype:
+https://eerie-mausoleum-50289.herokuapp.com/
  
